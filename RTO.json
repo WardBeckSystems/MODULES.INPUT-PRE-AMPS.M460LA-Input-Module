@@ -10,7 +10,7 @@
  "straps": [],
  "power": [],
  "sources": [
-  "Engineering/RTO-144/M460A/M460A.rto144.json",
+  "WBSps.ca/Github.WardBeckSystems/MODULES/INPUT-PRE-AMPS/MODULES.INPUT-PRE-AMPS.M460A-Input-Module/PINOUTS/M460A.rto144.json",
   "Modules/INPUT-PRE-AMPS/M460A/PINOUTS/1977 - M460A - 460-04-004 - KYYS CONNECTOR REAR VIEW.jpg"
  ],
  "pins": [
@@ -320,6 +320,6 @@
   }
  ],
  "built_from": {
-  "synthesized": "tools/symbol_synth.py in WBSps.ca from Engineering/RTO-144/M460A/M460A.rto144.json"
+  "synthesized": "tools/symbol_synth.py in WBSps.ca from WBSps.ca/Github.WardBeckSystems/MODULES/INPUT-PRE-AMPS/MODULES.INPUT-PRE-AMPS.M460A-Input-Module/PINOUTS/M460A.rto144.json"
  }
 }
