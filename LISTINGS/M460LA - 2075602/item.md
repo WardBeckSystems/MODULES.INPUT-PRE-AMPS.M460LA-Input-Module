@@ -19,9 +19,9 @@ Hammond Audio Input Transformer, goes down to 20HZ
 Untested / Looks to be in very nice shape
 Came from a decommissioned mixing console
 
-![M460LA - Input Module - 2075602 - 01.jpg](<M460LA - Input Module - 2075602 - 01.jpg>)
-![M460LA - Input Module - 2075602 - 02.jpg](<M460LA - Input Module - 2075602 - 02.jpg>)
-![M460LA - Input Module - 2075602 - 03.jpg](<M460LA - Input Module - 2075602 - 03.jpg>)
-![M460LA - Input Module - 2075602 - 04.jpg](<M460LA - Input Module - 2075602 - 04.jpg>)
-![M460LA - Input Module - 2075602 - 05.jpg](<M460LA - Input Module - 2075602 - 05.jpg>)
-![M460LA - Input Module - 2075602 - 06.jpg](<M460LA - Input Module - 2075602 - 06.jpg>)
+![M460LA - Input Module - 2075602 - 01.jpg](<2075602 - 01.jpg>)
+![M460LA - Input Module - 2075602 - 02.jpg](<2075602 - 02.jpg>)
+![M460LA - Input Module - 2075602 - 03.jpg](<2075602 - 03.jpg>)
+![M460LA - Input Module - 2075602 - 04.jpg](<2075602 - 04.jpg>)
+![M460LA - Input Module - 2075602 - 05.jpg](<2075602 - 05.jpg>)
+![M460LA - Input Module - 2075602 - 06.jpg](<2075602 - 06.jpg>)
